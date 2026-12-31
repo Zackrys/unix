@@ -1,0 +1,25 @@
+sh scripts/demo.sh
+
+===== serial =====
+MODE=serial  PARENT_PID=178
+WORKER  PID           LINES    WORDS      BYTES  FILE / ERROR
+1       178               2        5         32  samples/alpha.txt
+2       178               2        7         56  samples/beta.txt
+3       178               1        4         29  samples/notes.txt
+TOTAL successful=3/3 lines=5 words=16 bytes=117
+
+===== thread =====
+MODE=thread  PARENT_PID=179
+WORKER  PID           LINES    WORDS      BYTES  FILE / ERROR
+1       179               2        5         32  samples/alpha.txt
+2       179               2        7         56  samples/beta.txt
+3       179               1        4         29  samples/notes.txt
+TOTAL successful=3/3 lines=5 words=16 bytes=117
+
+===== process =====
+MODE=process  PARENT_PID=183
+WORKER  PID           LINES    WORDS      BYTES  FILE / ERROR
+1       184               2        5         32  samples/alpha.txt
+2       185               2        7         56  samples/beta.txt
+3       186               1        4         29  samples/notes.txt
+TOTAL successful=3/3 lines=5 words=16 bytes=117

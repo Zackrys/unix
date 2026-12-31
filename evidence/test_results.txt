@@ -1,0 +1,26 @@
+python3 tests/test_analyzer.py
+test_against_wc_in_c_locale (__main__.AnalyzerTests.test_against_wc_in_c_locale) ... ok
+test_all_ascii_whitespace (__main__.AnalyzerTests.test_all_ascii_whitespace) ... ok
+test_bad_mode (__main__.AnalyzerTests.test_bad_mode) ... ok
+test_binary_nul (__main__.AnalyzerTests.test_binary_nul) ... ok
+test_crlf (__main__.AnalyzerTests.test_crlf) ... ok
+test_cross_read_buffer (__main__.AnalyzerTests.test_cross_read_buffer) ... ok
+test_directory_rejected (__main__.AnalyzerTests.test_directory_rejected) ... ok
+test_empty (__main__.AnalyzerTests.test_empty) ... ok
+test_fifo_rejected_without_blocking (__main__.AnalyzerTests.test_fifo_rejected_without_blocking) ... ok
+test_help_and_default_mode (__main__.AnalyzerTests.test_help_and_default_mode) ... ok
+test_limit_32_files (__main__.AnalyzerTests.test_limit_32_files) ... ok
+test_no_files (__main__.AnalyzerTests.test_no_files) ... ok
+test_no_final_newline (__main__.AnalyzerTests.test_no_final_newline) ... ok
+test_partial_failure_keeps_good_results (__main__.AnalyzerTests.test_partial_failure_keeps_good_results) ... ok
+test_random_bytes (__main__.AnalyzerTests.test_random_bytes) ... ok
+test_spaces_quotes_control_and_chinese_path (__main__.AnalyzerTests.test_spaces_quotes_control_and_chinese_path) ... ok
+test_three_files_and_worker_pids (__main__.AnalyzerTests.test_three_files_and_worker_pids) ... ok
+test_too_many_files (__main__.AnalyzerTests.test_too_many_files) ... ok
+test_unknown_option (__main__.AnalyzerTests.test_unknown_option) ... ok
+test_utf8_bytes_not_characters (__main__.AnalyzerTests.test_utf8_bytes_not_characters) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.220s
+
+OK

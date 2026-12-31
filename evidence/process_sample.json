@@ -1,0 +1,42 @@
+{
+  "mode": "process",
+  "parent_pid": 15,
+  "files": [
+    {
+      "path": "samples/alpha.txt",
+      "worker": 1,
+      "pid": 16,
+      "ok": true,
+      "lines": 2,
+      "words": 5,
+      "bytes": 32,
+      "error": ""
+    },
+    {
+      "path": "samples/beta.txt",
+      "worker": 2,
+      "pid": 17,
+      "ok": true,
+      "lines": 2,
+      "words": 7,
+      "bytes": 56,
+      "error": ""
+    },
+    {
+      "path": "samples/notes.txt",
+      "worker": 3,
+      "pid": 18,
+      "ok": true,
+      "lines": 1,
+      "words": 4,
+      "bytes": 29,
+      "error": ""
+    }
+  ],
+  "total": {
+    "successful_files": 3,
+    "lines": 5,
+    "words": 16,
+    "bytes": 117
+  }
+}
